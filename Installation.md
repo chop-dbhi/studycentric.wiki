@@ -85,6 +85,11 @@ define({
     ImagesPerRow:3,
     DisableClinicalWarning:false,
     MeasurementPrecision:1,
+    JSONP:0,
+    HoverColor:"#FFAA56",
+    HintColor: "#FFFFFF",
+    MeasurementColor: "#00FF00",
+    png: false,
     EnableReportConcern:false,
     ReportConcernUrl:"../concerns/",
     ReportConcernEmail:"Enter Email"
