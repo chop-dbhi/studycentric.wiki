@@ -94,7 +94,7 @@ define({
     ImagesPerRow:3,
     DisableClinicalWarning:false,
     MeasurementPrecision:1,
-    JSONP:0,
+    JSONP:1,
     HoverColor:"#FFAA56",
     HintColor: "#FFFFFF",
     MeasurementColor: "#00FF00",
